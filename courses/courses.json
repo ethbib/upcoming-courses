@@ -1,33 +1,9 @@
 {
-  "updated": "2026-12-01T22:19:59+00:00",
+  "updated": "2026-12-03T03:31:25+00:00",
   "courses": [
     {
-      "date": "2026-12-01",
-      "time": "13:00–16:00",
-      "title": "Mastering scientific writing with AI-based tools",
-      "duration": "3h",
-      "online": false,
-      "url": "https://library.ethz.ch/en/kurse-und-beratung/courses-and-workshops/details.15568o.html"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "11:00–12:30",
-      "title": "Preventing plagiarism and citing correctly - also in times of AI",
-      "duration": "90 min",
-      "online": false,
-      "url": "https://library.ethz.ch/en/kurse-und-beratung/courses-and-workshops/details.15515o.html"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "15:15–15:30",
-      "title": "Publishing Open Source Software in the Research Collection (Coffee Lecture)",
-      "duration": "15 min",
-      "online": true,
-      "url": "https://library.ethz.ch/en/kurse-und-beratung/courses-and-workshops/details.15806o.html"
-    },
-    {
       "date": "2026-12-08",
-      "time": "09:00–12:00",
+      "time": "",
       "title": "Critical AI Literacy: Where LLMs Fail, Mislead, and Deskill You",
       "duration": "3h",
       "online": false,
@@ -51,7 +27,7 @@
     },
     {
       "date": "2026-12-09",
-      "time": "17:00–18:30",
+      "time": "",
       "title": "Scientific illustrations – visualising research data (German)",
       "duration": "90 min",
       "online": false,
@@ -64,6 +40,14 @@
       "duration": "3h",
       "online": false,
       "url": "https://library.ethz.ch/en/kurse-und-beratung/courses-and-workshops/details.15569o.html"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "16:15–17:30",
+      "title": "Stop procrastination – start writing (German)",
+      "duration": "75 min",
+      "online": true,
+      "url": "https://library.ethz.ch/en/kurse-und-beratung/courses-and-workshops/details.15464o.html"
     }
   ]
 }
