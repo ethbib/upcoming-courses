@@ -1,21 +1,4 @@
 {
-  "updated": "2026-12-14T20:31:20+00:00",
-  "courses": [
-    {
-      "date": "2026-12-14",
-      "time": "09:00–12:00",
-      "title": "Mastering scientific writing with AI-based tools",
-      "duration": "3h",
-      "online": false,
-      "url": "https://library.ethz.ch/en/kurse-und-beratung/courses-and-workshops/details.15569o.html"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "16:15–17:30",
-      "title": "Stop procrastination – start writing (German)",
-      "duration": "75 min",
-      "online": true,
-      "url": "https://library.ethz.ch/en/kurse-und-beratung/courses-and-workshops/details.15464o.html"
-    }
-  ]
+  "updated": "2026-12-16T09:12:53+00:00",
+  "courses": []
 }
