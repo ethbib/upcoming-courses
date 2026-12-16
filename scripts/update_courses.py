@@ -58,6 +58,12 @@ def main():
     soup = get(LIST_URL)
     table, heads = find_course_table(soup)
     if table is None:
+        page_text = clean(soup.get_text(" ")).lower()
+        if re.search(r"no courses available|keine kurse", page_text):
+            # The library has no courses scheduled (e.g. holidays): show an empty list.
+            write([])
+            print("The library page currently lists no courses. Wrote an empty list.")
+            return
         sys.exit("Course table not found - page layout may have changed. Keeping old data.")
 
     def col(*names):
@@ -100,10 +106,14 @@ def main():
                         "duration": duration, "online": online, "url": url})
 
     courses.sort(key=lambda c: (c["date"], c["time"]))
+    write(courses)
+    print(f"Wrote {len(courses)} courses to {OUT}")
+
+
+def write(courses):
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({"updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
                                "courses": courses}, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Wrote {len(courses)} courses to {OUT}")
 
 
 if __name__ == "__main__":
