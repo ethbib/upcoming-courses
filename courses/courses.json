@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T11:58:40+00:00",
+  "updated": "2027-01-01T12:17:00+00:00",
   "courses": [
     {
       "date": "2027-01-12",
@@ -8,6 +8,14 @@
       "duration": "75 min",
       "online": true,
       "url": "https://library.ethz.ch/en/kurse-und-beratung/courses-and-workshops/details.15930o.html"
+    },
+    {
+      "date": "2027-01-14",
+      "time": "09:30–11:30",
+      "title": "FAIR² Tool Test: Exploring AI-Supported Data Curation and Publication",
+      "duration": "2h",
+      "online": false,
+      "url": "https://library.ethz.ch/en/kurse-und-beratung/courses-and-workshops/details.15863o.html"
     }
   ]
 }
